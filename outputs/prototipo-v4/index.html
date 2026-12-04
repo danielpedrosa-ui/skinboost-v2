@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SkinBoost. Uma experiência demonstrativa de skincare com uma escolha explicada. Case fictício.">
+<meta name="theme-color" content="#352333">
+<title>SkinBoost — Proposta V4 · Uma escolha explicada</title>
+<link rel="icon" href="../brand/skinboost-simbolo-ameixa.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/hero-figma-bg.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="proposta.css"><link rel="stylesheet" href="correcao.css"><link rel="stylesheet" href="editorial.css?v=responsive-overflow-fix-20261203b"><script src="app.js?v=roberta-portrait-update" defer></script>
+</head>
+<body>
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<header class="header">
+<a href="#inicio" aria-label="SkinBoost, início"><img class="logo" src="../brand/skinboost-ameixa-profunda.svg" alt="SkinBoost" width="180"></a>
+<nav id="mainNav" aria-label="Principal"><a href="#colecao">A coleção</a><a href="#material">O design</a><a href="#jornada">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="#inicio" class="mobile-start">Começar minha conversa ↗</a></nav>
+<a class="nav-cta" href="#inicio">Começar minha conversa <span aria-hidden="true">↗</span></a>
+<button type="button" class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+</header>
+<main id="principal">
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+<img class="hero-person-background" src="assets/hero-figma-bg.webp" alt="Retrato sintético de uma mulher sorrindo e segurando o frasco SkinBoost Comfort." fetchpriority="high" decoding="async">
+<div class="hero-glass-panel" aria-hidden="true"></div>
+<div class="hero-copy">
+<h1 id="hero-title">Um cuidado<br>que começa<br><span>com você.</span></h1>
+<p class="intro">Conte o que você busca para sua pele.<br>Explore uma escolha e entenda o porquê.</p>
+<form class="prompt" id="conversa">
+<div class="prompt-top"><label for="objetivo">O que você busca para sua pele?</label><span class="demo-label">DEMO</span></div>
+<textarea id="objetivo" name="objetivo" rows="2" maxlength="600" placeholder="Quero uma rotina mais simples, mas não sei por onde começar…"></textarea>
+<div class="prompt-actions"><button class="photo-button" type="button" id="attachPhoto"><span aria-hidden="true">＋</span> Foto opcional</button><button class="round-button" type="submit" aria-label="Descobrir minha rotina"><span aria-hidden="true">↗</span></button></div>
+<p class="photo-summary" id="photoSummary" role="status" hidden></p>
+</form>
+<div class="suggestions" aria-label="Sugestões de objetivo"><button type="button" data-prompt="Quero uma rotina com poucos passos e uma textura leve.">Poucos passos <span aria-hidden="true">＋</span></button><button type="button" data-prompt="Quero conversar sobre conforto e hidratação.">Mais conforto <span aria-hidden="true">＋</span></button><button type="button" data-prompt="Quero entender o cuidado com a aparência da textura.">Cuidar da textura <span aria-hidden="true">＋</span></button></div>
+<p class="micro">Demonstração roteirizada · Sem análise clínica ou IA conectada.</p>
+</div>
+<p class="hero-image-credit">Pessoa sintética · Imagem gerada por IA</p>
+</section>
+<section class="cream-section" id="vantagens" aria-labelledby="cream-title">
+<img class="cream-background" src="assets/cream-section-bg-figma.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+<div class="cream-ripple-fallback" aria-hidden="true"><div class="cream-ripple-image"></div><i></i><i></i></div>
+<canvas class="cream-canvas" aria-hidden="true"></canvas>
+<img class="cream-hands" src="assets/maos-creme.png" alt="Mãos aplicando creme SkinBoost" loading="lazy" decoding="async">
+<div class="cream-content"><article class="cream-panel">
+<p class="eyebrow">Pele, pessoas e possibilidades</p>
+<h2 id="cream-title">Não começa<br>no frasco.<br><span>Começa em você.</span></h2>
+<p class="cream-description">Seu momento, suas preferências, seu jeito de cuidar. A proposta é dar espaço a essa conversa antes de apresentar uma opção.</p>
+</article></div>
+</section>
+<section class="figma-products" id="ritual-produtos" aria-label="Explore os produtos SkinBoost">
+<div class="figma-products-track" id="figmaProductsTrack">
+<article class="figma-product-slide product-balance"><div class="figma-product-copy"><p class="eyebrow">A forma do cuidado</p><h2>O detalhe também<br>faz parte da escolha.</h2><figure class="figma-ritual"><img src="assets/ritual-cuidado.png" alt="Pessoa aplicando creme no rosto" loading="lazy"></figure></div><div class="figma-product-stage"><img class="figma-vector" src="assets/figma-product-symbol.svg" alt="" aria-hidden="true"><div class="figma-orbit"></div><div class="figma-bottle-frame"><img class="figma-bottle" src="assets/figma-mockup-balance.png" alt="Mockup SkinBoost Balance, 30 ml" loading="lazy"></div><span class="figma-product-number">01</span><div class="figma-product-label"><strong>Balance</strong><p>A leveza da seda encontra a delicadeza da porcelana em uma silhueta contínua, onde cada detalhe inspira equilíbrio.</p></div></div></article>
+<article class="figma-product-slide product-comfort"><div class="figma-product-copy"><p class="eyebrow">A forma do cuidado</p><h2>O detalhe também<br>faz parte da escolha.</h2><figure class="figma-ritual"><img src="assets/figma-persona-marina.png" alt="Retrato de Marina" loading="lazy"></figure></div><div class="figma-product-stage"><img class="figma-vector" src="assets/figma-product-symbol.svg" alt="" aria-hidden="true"><div class="figma-orbit"></div><div class="figma-bottle-frame"><img class="figma-bottle" src="assets/figma-mockup-comfort.png" alt="Mockup SkinBoost Comfort, 50 ml" loading="lazy"></div><span class="figma-product-number">02</span><div class="figma-product-label"><strong>Comfort</strong><p>A leveza da seda encontra a delicadeza da porcelana em uma silhueta contínua, onde cada detalhe inspira equilíbrio.</p></div></div></article>
+<article class="figma-product-slide product-renew"><div class="figma-product-copy"><p class="eyebrow">A forma do cuidado</p><h2>O detalhe também<br>faz parte da escolha.</h2><figure class="figma-ritual"><img src="assets/figma-pele-natural.png" alt="Retrato com pele natural" loading="lazy"></figure></div><div class="figma-product-stage"><img class="figma-vector" src="assets/figma-product-symbol.svg" alt="" aria-hidden="true"><div class="figma-orbit"></div><div class="figma-bottle-frame"><img class="figma-bottle" src="assets/figma-mockup-renew.png" alt="Mockup SkinBoost Renew, 100 ml" loading="lazy"></div><span class="figma-product-number">03</span><div class="figma-product-label"><strong>Renew</strong><p>A leveza da seda encontra a delicadeza da porcelana em uma silhueta contínua, onde cada detalhe inspira equilíbrio.</p></div></div></article>
+</div><nav class="figma-product-controls" aria-label="Navegação dos produtos"><button type="button" data-product-step="0" aria-label="Ver Balance" aria-current="true">01</button><button type="button" data-product-step="1" aria-label="Ver Comfort">02</button><button type="button" data-product-step="2" aria-label="Ver Renew">03</button></nav>
+</section>
+<section class="collection section-pad bento-figma" id="colecao" aria-labelledby="collection-title">
+<div class="section-heading"><div><p class="eyebrow">Uma coleção. Mais de um caminho.</p><h2 id="collection-title">O cuidado tem detalhes.<br>A escolha também.</h2></div><p>Produtos, contexto e escolhas no mesmo lugar. Explore os três conceitos e as possibilidades desta experiência.</p></div>
+<div class="bento bento-figma-grid">
+<article class="product-card balance bento-balance"><img class="bento-portrait" src="assets/figma-bento-balance.png" alt="Pessoa segurando o frasco Comfort em fotografia editorial." loading="lazy"><div class="product-meta"><span>01 / Balance</span><span>30 ml</span></div><div class="bento-balance-copy"><p class="product-kicker">Para quem busca leveza</p><h3>Começar<br>pelo essencial.</h3></div><button type="button" class="text-link" data-product="balance">Explorar Balance <span aria-hidden="true">↗</span></button></article>
+<div class="bento-figma-column">
+<figure class="bento-trio"><img src="assets/figma-bento-trio.png" alt="Os três frascos SkinBoost Balance, Comfort e Renew em conjunto." loading="lazy"><figcaption>A família em conjunto</figcaption></figure>
+<div class="bento-figma-bottom">
+<article class="product-card comfort bento-comfort"><img class="bento-card-image" src="assets/figma-bento-comfort.png" alt="Frasco SkinBoost Comfort sobre fundo rosado." loading="lazy"><div class="bento-product-copy"><p class="product-kicker">Para quem busca conforto</p><h3>Um olhar para<br>a hidratação.</h3></div><button type="button" class="text-link" data-product="comfort">Explorar Comfort <span aria-hidden="true">↗</span></button></article>
+<article class="product-card renew bento-renew"><img class="bento-card-image" src="assets/figma-bento-renew.png" alt="Frasco SkinBoost Renew sobre fundo ameixa." loading="lazy"><div class="product-meta"><span>03 / Renew</span><span>100 ml</span></div><div class="bento-product-copy"><p class="product-kicker">Para quem pensa em textura</p><h3>Cuidar da<br>aparência.</h3></div><button type="button" class="text-link" data-product="renew">Explorar Renew <span aria-hidden="true">↗</span></button></article>
+</div>
+</div>
+</div><p class="collection-note">Catálogo conceitual · Pessoas sintéticas nas fotografias, geradas por IA.</p>
+</section>
+<section class="comparison section-pad" id="acompanhamento" aria-labelledby="comparison-title"><div class="section-heading"><div><p class="eyebrow">A ideia de acompanhar</p><h2 id="comparison-title">Um registro.<br>Uma conversa que continua.</h2></div><p>O acompanhamento faz parte da visão do projeto. Esta comparação apenas ilustra a interface; não demonstra efeito de um produto.</p></div><figure class="comparison-figure interactive-comparison"><div class="compare-stage" id="compareStage" style="--reveal:50%"><div class="compare-image compare-after" role="img" aria-label="Depois simulado: lado direito da ilustração sintética original, não é resultado de uso."></div><div class="compare-image compare-before" role="img" aria-label="Antes simulado: lado esquerdo da ilustração sintética original."></div><span class="compare-badge before-badge">Antes simulado</span><span class="compare-badge after-badge">Depois simulado</span><span class="compare-divider" aria-hidden="true"><span>‹ ›</span></span><label class="sr-only" for="compareRange">Posição do comparador antes e depois sintético</label><input type="range" id="compareRange" min="0" max="100" value="50" step="1" aria-describedby="compareHelp" aria-valuetext="50% da imagem antes visível"></div><div class="compare-instructions" id="compareHelp"><span>Passe o mouse para revelar. No celular, arraste.</span><span>Teclado: use as setas ← →</span></div><figcaption><strong>Simulação visual. Imagens geradas por IA.</strong><span>Não representa resultado de uso.</span></figcaption></figure></section>
+<section class="journey scroll-section" id="jornada" aria-labelledby="journey-title"><div class="journey-inner sticky-panel section-pad"><video class="journey-video" id="journeyVideo" muted playsinline preload="metadata" aria-hidden="true"><source src="assets/mulher.mp4" type="video/mp4"></video><div class="journey-video-shade" aria-hidden="true"></div><div class="section-heading"><div><p class="eyebrow">Da conversa à escolha</p><h2 id="journey-title">Um boost na sua skin.<br>Um up na sua confiança.</h2></div><div class="journey-stats"><div><strong>03</strong><span>capítulos</span></div><div><strong>02</strong><span>entradas: texto e foto opcional</span></div></div></div>
+<div class="storyboard"><div class="storyboard-top"><span>STORYBOARD INTERATIVO</span><span id="storyPosition">01 / 03</span></div><div class="storyboard-frame" id="storyFrame"><div class="journey-portrait" role="img" aria-label="Retrato de um homem adulto sintético ilustrando o cenário fictício"></div><span class="story-giant" id="storyGiant" aria-hidden="true">01</span><div class="story-content"><p class="eyebrow" id="storyEyebrow">Seu ponto de partida</p><h3 id="storyTitle">Comece com<br>suas palavras.</h3><p id="storyText">Um objetivo em texto. Uma foto, se você quiser. A conversa começa pelo que você percebe.</p></div><div class="story-interface" aria-hidden="true"><span class="mini-symbol">↗</span><p id="storyBubble">“Quero uma rotina com poucos passos.”</p><div class="story-line"></div><div class="story-line short"></div><span class="small-label">Cenário fictício</span></div></div><div class="journey-progress-meta"><span><strong>Progresso do vídeo</strong><small>Controlado pela sua rolagem</small></span><strong class="journey-percent" id="journeyPercent" aria-live="off">0%</strong></div><div class="story-track" role="progressbar" aria-label="Progresso do vídeo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="storyProgress"></span></div><div class="journey-progress-scale"><span>Início</span><span>Fim do vídeo</span></div><div class="storyboard-bottom"><div class="chapter-tabs" aria-label="Capítulos do roteiro"><button type="button" data-story="0" aria-pressed="true">01 Objetivo</button><button type="button" data-story="1" aria-pressed="false">02 Contexto</button><button type="button" data-story="2" aria-pressed="false">03 Seleção</button></div><button type="button" id="playStory" class="play-button">▶ Reproduzir roteiro</button></div></div></div></section>
+
+<section class="testimonials-figma section-pad" aria-labelledby="personas-title">
+  <div class="testimonials-sticky">
+  <header class="testimonials-heading">
+    <p class="eyebrow">Histórias que guiam a proposta</p>
+    <h2 id="personas-title">O cuidado faz parte da vida.</h2>
+    <p>Três personas para dar forma às necessidades que a experiência quer acolher.</p>
+  </header>
+  <div class="testimonial-grid" aria-label="Personas e suas necessidades">
+    <article class="testimonial-card">
+      <img src="assets/persona-figma-nathalia.png" alt="Retrato de Nathalia, 18 anos" loading="lazy">
+      <div class="testimonial-quote"><span class="testimonial-arrow" aria-hidden="true">↗</span><blockquote>Prefiro uma rotina simples para cuidar das espinhas sem complicar meu dia.</blockquote><p>Nathalia, 18</p></div>
+    </article>
+    <article class="testimonial-card">
+      <img src="assets/persona-figma-lucas.png" alt="Retrato de Lucas, 26 anos" loading="lazy">
+      <div class="testimonial-quote"><span class="testimonial-arrow" aria-hidden="true">↗</span><blockquote>Gosto de começar com poucos passos e saber o valor de cada escolha.</blockquote><p>Lucas, 26</p></div>
+    </article>
+    <article class="testimonial-card">
+      <img src="assets/persona-figma-roberta.jpg" alt="Retrato de Roberta, 48 anos" loading="lazy" decoding="async">
+      <div class="testimonial-quote"><span class="testimonial-arrow" aria-hidden="true">↗</span><blockquote>Minha rotina é corrida. Prefiro um cuidado simples que caiba no meu dia.</blockquote><p>Roberta, 48</p></div>
+    </article>
+  </div>
+  <p class="fiction-note">Personas e falas fictícias, criadas para ilustrar necessidades. Não correspondem a relatos ou avaliações de clientes. Retratos sintéticos gerados por IA.</p>
+  </div>
+</section>
+<section class="faq section-pad" id="duvidas" aria-labelledby="faq-title"><div><p class="eyebrow">Antes de começar</p><h2 id="faq-title">Clareza também<br>é cuidado.</h2><p>O que esta experiência faz<br>e o que ainda é uma proposta.</p></div><div class="faq-list"><details><summary>Isso é um diagnóstico da minha pele?</summary><p>Não. A proposta é organizar o que você relata e explicar uma seleção conceitual de catálogo. Observação visual e recomendação de produtos não equivalem a diagnóstico clínico. Este protótipo não realiza análise de pele.</p></details><details><summary>Preciso enviar uma foto?</summary><p>Não. Você pode percorrer toda a demonstração sem foto. Se escolher um arquivo, ele será usado apenas como prévia local na sessão, sem análise ou envio a serviços externos. Prefira imagens sintéticas neste case.</p></details><details id="privacidade"><summary>O que acontece com minhas respostas?</summary><p>Nesta versão, respostas e prévia ficam apenas na memória da página. Não há envio a um servidor, rastreamento, cadastro ou armazenamento persistente. Recarregar a página reinicia a experiência. Uma versão integrada precisará definir fornecedores, retenção, exclusão e consentimento antes de receber dados reais.</p></details><details><summary>Posso comprar os produtos ou seguir uma rotina?</summary><p>SkinBoost é um case fictício. Balance, Comfort e Renew são conceitos, sem venda disponível. Ingredientes, eficácia e instruções de uso dependem de definição e validação profissional. A demonstração não prescreve ordem ou frequência de uso.</p></details><details><summary>A seleção é feita por uma IA?</summary><p>Ainda não. O fluxo é identificado como demonstração e mostra o cenário fictício de Lucas. O texto digitado e a foto não são analisados. A proposta futura é organizar entradas e explicar escolhas dentro de um catálogo com regras aprovadas.</p></details><details id="customFaq"><summary>E a proposta SkinBoost Custom?</summary><p>É uma visão futura de produto individual. Exige avaliação profissional e validação de formulação e produção. Não é uma função disponível nesta entrega.</p></details></div></section>
+<section class="closing section-pad" aria-labelledby="closing-title">
+  <div class="closing-frame">
+    <img class="closing-background" src="assets/cta-skinboost-background.png" alt="" aria-hidden="true" loading="lazy">
+    <img class="closing-foreground" src="assets/cta-skinboost-foreground.png" alt="" aria-hidden="true" loading="lazy">
+    <div class="closing-overlay" aria-hidden="true"></div>
+    <div class="closing-copy">
+      <p class="eyebrow">Sua pele. Seu próximo passo.</p>
+      <h2 id="closing-title">Comece pelo que você sente.</h2>
+      <a class="closing-button" href="#inicio" id="finalCta">Descobrir minha rotina <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="figma-footer" id="footer">
+  <nav class="footer-top-nav" aria-label="Navegação do rodapé">
+    <a href="#jornada">Como funciona</a>
+    <a href="#colecao">Produtos</a>
+    <a href="#acompanhamento">Confiança</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="footer-mark" aria-hidden="true"><img src="assets/footer-wordmark.svg" alt=""></div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© 2026 SkinBoost · Projeto conceitual</p>
+    <div class="footer-social-group">
+      <span>Acompanhe nas redes</span>
+      <div class="footer-social-icons" role="img" aria-label="Instagram, LinkedIn e YouTube">
+        <span class="footer-social-instagram"><img src="assets/footer-social-instagram.svg" alt=""></span>
+        <span><img src="assets/footer-social-linkedin.svg" alt=""></span>
+        <span><img src="assets/footer-social-youtube.svg" alt=""></span>
+      </div>
+    </div>
+    <nav class="footer-meta" aria-label="Links institucionais">
+      <a href="#privacidade" id="privacyLink">Privacidade</a>
+      <a href="revisao/">Sobre a demonstração</a>
+      <a href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </nav>
+  </div>
+</footer>
+<dialog id="flowDialog" aria-labelledby="flowTitle"><div class="dialog-header"><span class="eyebrow">SkinBoost / demonstração</span><button class="circle" type="button" data-close="flowDialog" aria-label="Fechar conversa">×</button></div><div id="flowContent"></div></dialog>
+<dialog id="productDialog" aria-labelledby="productTitle"><div class="dialog-header"><span class="eyebrow">Catálogo conceitual</span><button class="circle" type="button" data-close="productDialog" aria-label="Fechar produto">×</button></div><div id="productContent"></div></dialog>
+<noscript><p class="noscript">Ative JavaScript para explorar a conversa, fichas, capítulos e personas. O conteúdo principal e as dúvidas continuam disponíveis.</p></noscript>
+</body></html>

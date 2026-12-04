@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Ameixa essencial · original",
+    "colors": [
+      "#472D3C",
+      "#F7F0ED",
+      "#CDB9BF",
+      "#B58C73",
+      "#FFFCFA"
+    ],
+    "names": [
+      "Ameixa",
+      "Pétala clara",
+      "Malva suave",
+      "Cobre suave",
+      "Porcelana"
+    ]
+  },
+  {
+    "name": "Ameixa profunda · recomendada",
+    "colors": [
+      "#352333",
+      "#F4EFE9",
+      "#BEA9B9",
+      "#B59A75",
+      "#FFFCF8"
+    ],
+    "names": [
+      "Ameixa profunda",
+      "Seda",
+      "Malva mineral",
+      "Champanhe fosco",
+      "Porcelana"
+    ]
+  },
+  {
+    "name": "Ameixa rosada",
+    "colors": [
+      "#63364D",
+      "#FAF0EF",
+      "#DAB6C3",
+      "#BA8A7A",
+      "#FFFCFB"
+    ],
+    "names": [
+      "Ameixa rosada",
+      "Rosa porcelana",
+      "Rosa seco",
+      "Cobre rosado",
+      "Branco quente"
+    ]
+  },
+  {
+    "name": "Ameixa violeta",
+    "colors": [
+      "#483452",
+      "#F3EFF6",
+      "#C4B6D1",
+      "#AAA0B3",
+      "#FDFBFF"
+    ],
+    "names": [
+      "Ameixa violeta",
+      "Névoa lilás",
+      "Lavanda mineral",
+      "Prata malva",
+      "Branco lilás"
+    ]
+  }
+]

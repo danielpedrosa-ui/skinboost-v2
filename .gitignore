@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+# Temporary caches and local working files
+tmp/
+*.log
+
+# Unrelated project in the shared workspace
+outputs/armario-planejado/
+
+# OS/editor artifacts
+.vscode/
+.idea/
